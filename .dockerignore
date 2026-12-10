@@ -1,0 +1,34 @@
+
+.git
+.gitignore
+
+.env
+.env.*
+!.env.example
+
+.venv
+venv
+jee_github_env
+
+__pycache__
+*.py[cod]
+.pytest_cache
+.mypy_cache
+.ruff_cache
+
+workspaces/
+*.log
+
+.DS_Store
+Thumbs.db
+
+
+# Docker image exports and archives
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# Build outputs
+dist/
+build/

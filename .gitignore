@@ -37,3 +37,13 @@ temp/
 # Local workspace data
 data/
 workspaces/
+
+# Docker image exports and archives
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# Build outputs
+dist/
+build/
